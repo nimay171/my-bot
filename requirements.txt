@@ -1,8 +1,4 @@
+requests
 firebase-admin
 pyotp
-requests
-python-telegram-bot
-pyTelegramBotAPI
-telebot
-aiohttp
-Flask
+beautifulsoup4
